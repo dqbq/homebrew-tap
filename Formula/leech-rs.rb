@@ -11,13 +11,13 @@
 # itself is the cask. The running copy classifies as a Homebrew
 # formula install from its Cellar/opt path.
 #
-# sha256 values from the v0.3.0 release SHA256SUMS (verified
+# sha256 values from the v0.3.1 release SHA256SUMS (verified
 # by fresh download). Bump version + hashes together per release.
 
 class LeechRs < Formula
   desc "Disk explorer that maps what is eating your disk"
-  homepage "https://github.com/turjaun985123/leech-rs"
-  version "0.3.0"
+  homepage "https://github.com/dqbq/leech-rs"
+  version "0.3.1"
   license "MIT"
 
   livecheck do
@@ -28,19 +28,19 @@ class LeechRs < Formula
   on_macos do
     depends_on macos: :ventura
 
-    url "https://github.com/turjaun985123/leech-rs/releases/download/v#{version}/leech-rs-#{version}-macos-universal.tar.gz"
-    sha256 "fc9ebbe289909e32758ce3ccd6871e633ba695cc75836b6df300d8fb6e7303ee"
+    url "https://github.com/dqbq/leech-rs/releases/download/v#{version}/leech-rs-#{version}-macos-universal.tar.gz"
+    sha256 "04af33751e4078727fd73d6d5d92d549cccdf8140d9b2f19a3e8872a6754dea7"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/turjaun985123/leech-rs/releases/download/v#{version}/leech-rs-#{version}-linux-x86_64"
-      sha256 "c9501b79a7fb3f51259a06933fbf563faabdec99d23590262bb1909fab93ab55"
+      url "https://github.com/dqbq/leech-rs/releases/download/v#{version}/leech-rs-#{version}-linux-x86_64"
+      sha256 "9b5dccc18bc75fec891586e918b0e1a739de53ebd0aa256829be171db903f1c9"
     end
 
     on_arm do
-      url "https://github.com/turjaun985123/leech-rs/releases/download/v#{version}/leech-rs-#{version}-linux-arm64"
-      sha256 "fc61c26f184158519d16ea046762b3c47ae4fbf4160e2a86f14defe65396ee26"
+      url "https://github.com/dqbq/leech-rs/releases/download/v#{version}/leech-rs-#{version}-linux-arm64"
+      sha256 "949baabd2bc9709b52ead17bd6c88cde5ce547eca013fbc9c9d37ad5ab5ae6cc"
     end
   end
 

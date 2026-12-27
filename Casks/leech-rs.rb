@@ -8,17 +8,17 @@
 # `brew upgrade --cask`. The running copy classifies as a Homebrew cask
 # install from its Caskroom path.
 #
-# sha256 values from the v0.3.0 release SHA256SUMS (verified
+# sha256 values from the v0.3.1 release SHA256SUMS (verified
 # by fresh download). Bump version + hashes together per release.
 
 cask "leech-rs" do
-  version "0.3.0"
-  sha256 "f1f5e425efdd9ff4aaa90aa56c6248204c713876eecbfdd9ef95647ee90b1ba2"
+  version "0.3.1"
+  sha256 "065ddb6a20d78ac7836d1c002bdcbbec968d75a94af79be2be0e015acafc733a"
 
-  url "https://github.com/turjaun985123/leech-rs/releases/download/v#{version}/leech-rs-#{version}-macos-universal.zip"
+  url "https://github.com/dqbq/leech-rs/releases/download/v#{version}/leech-rs-#{version}-macos-universal.zip"
   name "Leech"
   desc "Disk explorer that maps what is eating your disk"
-  homepage "https://github.com/turjaun985123/leech-rs"
+  homepage "https://github.com/dqbq/leech-rs"
 
   livecheck do
     url :url
